@@ -74,9 +74,9 @@ The notebook reports the following final test results:
 
 | Model | Accuracy | Precision | Recall | F1-Score |
 | --- | ---: | ---: | ---: | ---: |
-| SVM | 0.667 | Not explicitly summarized separately | Not explicitly summarized separately | 0.663 |
-| Random Forest | 0.672 | Not explicitly summarized separately | Not explicitly summarized separately | 0.659 |
-| k-NN | 0.365 | Not explicitly summarized separately | Not explicitly summarized separately | Not explicitly summarized separately |
+| SVM | 0.667 | 0.672 | 0.667 | 0.663 |
+| Random Forest | 0.672 | 0.673 | 0.672 | 0.659 |
+| k-NN | 0.365 | 0.539 | 0.365 | 0.370 |
 | CNN (ResNet50) | 0.964 | 0.968 | 0.964 | 0.965 |
 
 ### Key Takeaway
